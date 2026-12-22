@@ -1,0 +1,12 @@
+# LangChain Core
+langchain
+langchain-core
+
+# Google Gemini Integration
+langchain-google-genai
+
+# Environment Variable Management
+python-dotenv
+
+# Web UI
+streamlit

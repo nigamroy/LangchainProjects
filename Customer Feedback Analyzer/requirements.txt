@@ -1,0 +1,15 @@
+# LangChain Core
+langchain
+langchain-core
+
+# Google Gemini Integration
+langchain-google-genai
+
+# Structured Output & Validation
+pydantic
+
+# Environment Variable Management
+python-dotenv
+
+# Web UI
+streamlit
