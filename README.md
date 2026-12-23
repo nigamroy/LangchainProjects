@@ -9,6 +9,7 @@ A collection of beginner-friendly AI applications built with **Python**, **LangC
 | **[AI Concept Explainer](./AI%20Concept%20Explainer)** | Explains technical AI topics tailored to your chosen skill level (`beginner`, `intermediate`, `advanced`). | CLI | `ChatPromptTemplate`, LCEL (`prompt \| model \| StrOutputParser()`) |
 | **[Customer Feedback Analyzer](./Customer%20Feedback%20Analyzer)** | Analyzes customer feedback into validated structured fields (`category`, `sentiment`, `urgency`, `summary`, `suggested_action`). | CLI & Streamlit UI | Pydantic schemas, `with_structured_output`, JSON export |
 | **[Conversational Interview Coach](./Conversational%20Interview%20Coach)** | Multi-turn mock interview coach that asks one question at a time, streams feedback, and tracks named sessions. | CLI & Streamlit UI | `MessagesPlaceholder`, conversation memory window, streaming responses, multi-session state |
+| **[Business Operations Assistant](./Business%20Operations%20Assistant)** | Tool-calling assistant for inventory lookups, order status tracking, and strict price quotations on sample data. | CLI & Streamlit UI | `@tool`, `create_agent`, `TypedDict` data models, validation, tool call tracing |
 
 ## Repository Structure
 
@@ -33,6 +34,15 @@ LangchainProjects/
 │   ├── app.py              # Streamlit web UI
 │   ├── main.py             # CLI version
 │   ├── prompt.py
+│   ├── requirements.txt
+│   ├── .env.example
+│   └── README.md
+├── Business Operations Assistant/
+│   ├── app.py              # Streamlit web UI
+│   ├── main.py             # CLI version (create_agent)
+│   ├── tools.py            # @tool definitions
+│   ├── data.py             # TypedDict sample inventory & orders
+│   ├── test_tools.py       # Unit/validation tests
 │   ├── requirements.txt
 │   ├── .env.example
 │   └── README.md
@@ -73,7 +83,7 @@ Each project is self-contained with its own virtual environment, `requirements.t
      ```bash
      python main.py
      ```
-   - **Streamlit UI** *(Customer Feedback Analyzer & Conversational Interview Coach)*:
+   - **Streamlit UI** *(Customer Feedback Analyzer, Conversational Interview Coach & Business Operations Assistant)*:
      ```bash
      streamlit run app.py
      ```
